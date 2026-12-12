@@ -237,3 +237,97 @@ footer small {
     margin-right: 6%;
   }
 }
+
+/* ===== MENU LATERAL AVENIQ ===== */
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 998;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(300px, 82%);
+  height: 100%;
+  padding: 35px 25px;
+  background: #101321;
+  border-left: 1px solid rgba(140, 100, 255, 0.25);
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.4);
+  z-index: 999;
+  transform: translateX(100%);
+  transition: transform 0.35s ease;
+}
+
+.side-menu h2 {
+  color: #ffffff;
+  font-size: 25px;
+  margin-top: 45px;
+  margin-bottom: 5px;
+}
+
+.side-menu h2 span {
+  color: #a78bfa;
+}
+
+.side-menu p {
+  color: #9298ad;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.side-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.side-menu nav a {
+  display: block;
+  padding: 15px;
+  color: #e5e7f0;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.side-menu nav a:hover {
+  background: rgba(139, 92, 246, 0.18);
+  border-color: rgba(139, 92, 246, 0.4);
+}
+
+.menu-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+body.menu-open .menu-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.menu-open .side-menu {
+  transform: translateX(0);
+}
+
+body.menu-open {
+  overflow: hidden;
+}
