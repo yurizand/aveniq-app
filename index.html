@@ -18,15 +18,50 @@
 
   <header class="header" id="inicio">
     <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
-    <button class="menu-button" aria-label="Abrir menu">☰</button>
+
+    <button
+      class="menu-button"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
   </header>
+
+  <!-- MENU LATERAL -->
+
+  <div class="menu-overlay"></div>
+
+  <aside class="side-menu">
+
+    <button class="menu-close" aria-label="Fechar menu">
+      ✕
+    </button>
+
+    <h2>AVENIQ<span>.</span></h2>
+
+    <p>Seu espaço digital.</p>
+
+    <nav>
+      <a href="#inicio">⌂ Início</a>
+      <a href="#ferramentas">⚙ Ferramentas</a>
+      <a href="#bloco-de-notas">📝 Bloco de notas</a>
+      <a href="#comunidade">✦ Comunidade</a>
+    </nav>
+
+  </aside>
 
   <main>
 
+    <!-- INÍCIO -->
+
     <section class="hero">
+
       <span class="tag">✦ SEU NOVO ESPAÇO DIGITAL</span>
 
-      <h1>O futuro começa com <span>simplicidade.</span></h1>
+      <h1>
+        O futuro começa com <span>simplicidade.</span>
+      </h1>
 
       <p>
         Ferramentas inteligentes para organizar, criar e simplificar seu dia a dia.
@@ -35,7 +70,10 @@
       <a href="#ferramentas" class="main-button">
         Explorar ferramentas ↗
       </a>
+
     </section>
+
+    <!-- FERRAMENTAS -->
 
     <section class="tools" id="ferramentas">
 
@@ -71,7 +109,10 @@
         </article>
 
       </div>
+
     </section>
+
+    <!-- COMUNIDADE -->
 
     <section class="community" id="comunidade">
 
@@ -94,6 +135,8 @@
 
   </main>
 
+  <!-- RODAPÉ -->
+
   <footer>
 
     <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
@@ -104,7 +147,11 @@
 
   </footer>
 
+  <!-- JAVASCRIPT -->
+
   <script src="script.js"></script>
+
+  <!-- SERVICE WORKER / PWA -->
 
   <script>
     if ("serviceWorker" in navigator) {
