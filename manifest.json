@@ -1,0 +1,24 @@
+
+{
+  "name": "AVENIQ",
+  "short_name": "AVENIQ",
+  "description": "Simplifique. Organize. Evolua.",
+  "start_url": "/aveniq-app/",
+  "scope": "/aveniq-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b14",
+  "theme_color": "#090b14",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
