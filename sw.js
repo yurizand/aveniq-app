@@ -1,12 +1,14 @@
 
-const CACHE_NAME = "aveniq-v1";
+const CACHE_NAME = "aveniq-v2";
 
 const FILES_TO_CACHE = [
   "/aveniq-app/",
   "/aveniq-app/index.html",
   "/aveniq-app/style.css",
   "/aveniq-app/script.js",
-  "/aveniq-app/manifest.json"
+  "/aveniq-app/manifest.json",
+  "/aveniq-app/icons/icon-192.png",
+  "/aveniq-app/icons/icon-512.png"
 ];
 
 self.addEventListener("install", event => {
@@ -52,4 +54,3 @@ self.addEventListener("fetch", event => {
       .catch(() => caches.match(event.request))
   );
 });
-        
