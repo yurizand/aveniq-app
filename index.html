@@ -18,14 +18,7 @@
 
   <header class="header" id="inicio">
     <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
-
-    <button
-      class="menu-button"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-    >
-      ☰
-    </button>
+    <button class="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
   </header>
 
   <!-- MENU LATERAL -->
@@ -33,35 +26,26 @@
   <div class="menu-overlay"></div>
 
   <aside class="side-menu">
-
-    <button class="menu-close" aria-label="Fechar menu">
-      ✕
-    </button>
+    <button class="menu-close" aria-label="Fechar menu">✕</button>
 
     <h2>AVENIQ<span>.</span></h2>
-
     <p>Seu espaço digital.</p>
 
     <nav>
       <a href="#inicio">⌂ Início</a>
       <a href="#ferramentas">⚙ Ferramentas</a>
-      <a href="#bloco-de-notas">📝 Bloco de notas</a>
       <a href="#comunidade">✦ Comunidade</a>
     </nav>
-
   </aside>
 
   <main>
 
-    <!-- INÍCIO -->
+    <!-- APRESENTAÇÃO -->
 
     <section class="hero">
-
       <span class="tag">✦ SEU NOVO ESPAÇO DIGITAL</span>
 
-      <h1>
-        O futuro começa com <span>simplicidade.</span>
-      </h1>
+      <h1>O futuro começa com <span>simplicidade.</span></h1>
 
       <p>
         Ferramentas inteligentes para organizar, criar e simplificar seu dia a dia.
@@ -70,7 +54,6 @@
       <a href="#ferramentas" class="main-button">
         Explorar ferramentas ↗
       </a>
-
     </section>
 
     <!-- FERRAMENTAS -->
@@ -80,36 +63,60 @@
       <div class="section-heading">
         <span>AVENIQ TOOLS</span>
         <h2>O que você precisa hoje?</h2>
+        <p>Um conjunto de ferramentas para facilitar sua rotina.</p>
       </div>
 
       <div class="tool-grid">
 
-        <article class="tool-card">
+        <article class="tool-card" data-tool="calculator">
           <span>🧮</span>
-          <h3>Calculadora</h3>
-          <p>Cálculos rápidos e práticos.</p>
+          <h3>Calculadora avançada</h3>
+          <p>Operações, porcentagens, potências e raízes.</p>
         </article>
 
-        <article class="tool-card">
-          <span>📏</span>
-          <h3>Conversor</h3>
-          <p>Converta unidades facilmente.</p>
+        <article class="tool-card" data-tool="converter">
+          <span>💱</span>
+          <h3>Conversor inteligente</h3>
+          <p>Conversões de moedas, medidas e temperatura.</p>
         </article>
 
-        <article class="tool-card" id="bloco-de-notas">
+        <article class="tool-card" data-tool="tasks">
+          <span>📋</span>
+          <h3>Organizador de tarefas</h3>
+          <p>Organize atividades e acompanhe prioridades.</p>
+        </article>
+
+        <article class="tool-card" data-tool="pomodoro">
+          <span>⏳</span>
+          <h3>Foco e produtividade</h3>
+          <p>Temporizador Pomodoro para suas sessões de foco.</p>
+        </article>
+
+        <article class="tool-card" data-tool="calendar">
+          <span>📅</span>
+          <h3>Calendário</h3>
+          <p>Planeje compromissos e organize seus dias.</p>
+        </article>
+
+        <article class="tool-card" data-tool="password">
+          <span>🔐</span>
+          <h3>Gerador de senhas</h3>
+          <p>Crie senhas fortes para proteger suas contas.</p>
+        </article>
+
+        <article class="tool-card" data-tool="finance">
+          <span>📊</span>
+          <h3>Controle financeiro</h3>
+          <p>Acompanhe seu orçamento e seus gastos.</p>
+        </article>
+
+        <article class="tool-card" data-tool="editor">
           <span>📝</span>
-          <h3>Bloco de notas</h3>
-          <p>Guarde suas ideias e lembretes.</p>
-        </article>
-
-        <article class="tool-card">
-          <span>⏱️</span>
-          <h3>Cronômetro</h3>
-          <p>Controle seu tempo.</p>
+          <h3>Editor de textos</h3>
+          <p>Escreva, organize e salve suas ideias.</p>
         </article>
 
       </div>
-
     </section>
 
     <!-- COMUNIDADE -->
@@ -138,20 +145,16 @@
   <!-- RODAPÉ -->
 
   <footer>
-
     <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
 
     <p>© 2026 AVENIQ. Todos os direitos reservados.</p>
 
     <small>Simplifique. Organize. Evolua.</small>
-
   </footer>
 
-  <!-- JAVASCRIPT -->
+  <!-- SCRIPTS -->
 
   <script src="script.js"></script>
-
-  <!-- SERVICE WORKER / PWA -->
 
   <script>
     if ("serviceWorker" in navigator) {
