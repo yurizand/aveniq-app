@@ -308,3 +308,28 @@ tools.forEach((tool, index) => {
 });
 
 console.log("AVENIQ iniciado com sucesso!");
+
+/* ===== MENU LATERAL AVENIQ ===== */
+
+const menuButton = document.querySelector(".menu-button");
+const menuClose = document.querySelector(".menu-close");
+const menuOverlay = document.querySelector(".menu-overlay");
+const menuLinks = document.querySelectorAll(".side-menu nav a");
+
+function openMenu() {
+  document.body.classList.add("menu-open");
+  menuButton.setAttribute("aria-expanded", "true");
+}
+
+function closeMenu() {
+  document.body.classList.remove("menu-open");
+  menuButton.setAttribute("aria-expanded", "false");
+}
+
+menuButton.addEventListener("click", openMenu);
+menuClose.addEventListener("click", closeMenu);
+menuOverlay.addEventListener("click", closeMenu);
+
+menuLinks.forEach(link => {
+  link.addEventListener("click", closeMenu);
+});
