@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,12 +11,13 @@
   <title>AVENIQ — Simplifique sua vida</title>
 
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 
 <body>
 
-  <header class="header">
-    <a href="#" class="logo">AVENIQ<span>.</span></a>
+  <header class="header" id="inicio">
+    <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
     <button class="menu-button" aria-label="Abrir menu">☰</button>
   </header>
 
@@ -56,7 +58,7 @@
           <p>Converta unidades facilmente.</p>
         </article>
 
-        <article class="tool-card">
+        <article class="tool-card" id="bloco-de-notas">
           <span>📝</span>
           <h3>Bloco de notas</h3>
           <p>Guarde suas ideias e lembretes.</p>
@@ -71,7 +73,7 @@
       </div>
     </section>
 
-    <section class="community">
+    <section class="community" id="comunidade">
 
       <h2>Faça parte da comunidade.</h2>
 
@@ -94,7 +96,7 @@
 
   <footer>
 
-    <a href="#" class="logo">AVENIQ<span>.</span></a>
+    <a href="#inicio" class="logo">AVENIQ<span>.</span></a>
 
     <p>© 2026 AVENIQ. Todos os direitos reservados.</p>
 
@@ -104,6 +106,15 @@
 
   <script src="script.js"></script>
 
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/aveniq-app/sw.js")
+          .then(() => console.log("AVENIQ PWA ativado!"))
+          .catch(error => console.error("Erro no PWA:", error));
+      });
+    }
+  </script>
+
 </body>
-  </html>
-  
+</html>
